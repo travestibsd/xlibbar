@@ -34,8 +34,8 @@ Add the following line before "fi"):
 
 Support & Donations
 If you find this project useful and would like to support the developer,contributions are greatly appreciated:
-   PayPal: anludesousa@gmail.com
-   PIX (Brasil only): chavepixanlu@gmail.com
+🌐PayPal: anludesousa@gmail.com
+🇧🇷PIX (Brasil): chavepixanlu@gmail.com
 
 This software was developed by Anlu Rodrigues de Sousa (she/her), 
 a proud Transfem!
